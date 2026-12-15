@@ -166,6 +166,6 @@ I'm interested in collaborating on Python, AI/ML, Generative AI, and open-source
 
 Always learning, experimenting, and building things that solve meaningful problems.
 
-\<p align="center">
-&#x20; \<i>Building with Python. Exploring Intelligence. Contributing to Open Source.\</i>
-\</p>
+<p align="center">
+  <i>Building with Python. Exploring Intelligence. Contributing to Open Source.</i>
+</p>
